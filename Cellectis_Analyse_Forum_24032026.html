@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cellectis ALCLS — Analyse Forum 24/03/2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#04060f;--surface:#080c18;--surface2:#0d1226;--border:#131a30;--accent:#818cf8;--green:#34d399;--blue:#38bdf8;--warn:#fbbf24;--danger:#f87171;--orange:#fb923c;--purple:#c084fc;--teal:#2dd4bf;--text:#b8bde0;--heading:#eef0ff;--muted:#1e2448}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--text);font-family:'Exo 2',sans-serif;font-size:14.5px;line-height:1.7;padding:28px 18px 60px}
+.wrap{max-width:900px;margin:0 auto}
+.hero{background:linear-gradient(135deg,#05071a,#07091e);border:1px solid var(--border);border-top:3px solid var(--purple);border-radius:14px;padding:26px 28px 22px;margin-bottom:24px;position:relative;overflow:hidden}
+.hero::before{content:'✂️';position:absolute;right:28px;top:50%;transform:translateY(-50%);font-size:80px;opacity:.07;pointer-events:none}
+.badge{display:inline-flex;align-items:center;background:rgba(192,132,252,.1);border:1px solid rgba(192,132,252,.28);border-radius:20px;padding:4px 14px;font-size:11px;font-weight:700;color:var(--purple);letter-spacing:1.5px;text-transform:uppercase;margin-bottom:14px}
+.hero h1{font-size:22px;font-weight:900;color:var(--heading);line-height:1.25;margin-bottom:10px}
+.hero-meta{display:flex;flex-wrap:wrap;gap:14px;font-size:12px;color:#8892c0}
+.alert{border-radius:12px;padding:16px 20px;margin-bottom:14px}
+.ag{background:rgba(52,211,153,.07);border:1px solid rgba(52,211,153,.28)}
+.ag .at{font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:var(--green);margin-bottom:8px}
+.ag p{color:#a7f3d0;font-size:13.5px;margin-bottom:5px}
+.aw{background:rgba(251,191,36,.07);border:1px solid rgba(251,191,36,.28)}
+.aw .at{font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:var(--warn);margin-bottom:8px}
+.aw p{color:#fde68a;font-size:13.5px;margin-bottom:5px}
+.ab{background:rgba(56,189,248,.07);border:1px solid rgba(56,189,248,.28)}
+.ab .at{font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:var(--blue);margin-bottom:8px}
+.ab p{color:#bae6fd;font-size:13.5px;margin-bottom:5px}
+.ap{background:rgba(192,132,252,.07);border:1px solid rgba(192,132,252,.28)}
+.ap .at{font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:var(--purple);margin-bottom:8px}
+.ap p{color:#e9d5ff;font-size:13.5px;margin-bottom:5px}
+.alert p:last-child{margin-bottom:0}
+strong{color:var(--heading);font-weight:700}
+.slbl{font-size:11px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:var(--purple);margin-bottom:14px;display:flex;align-items:center;gap:10px}
+.slbl::after{content:'';flex:1;height:1px;background:var(--border)}
+.kg{display:grid;grid-template-columns:repeat(auto-fill,minmax(175px,1fr));gap:10px;margin-bottom:28px}
+.kpi{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:14px 16px}
+.kl{font-size:10.5px;color:#8892c0;text-transform:uppercase;letter-spacing:1px;margin-bottom:5px}
+.kv{font-family:'JetBrains Mono',monospace;font-size:17px;font-weight:600;color:var(--heading);margin-bottom:3px}
+.kd{font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:700}
+.kd.up{color:var(--green)}.kd.warn{color:var(--warn)}.kd.bl{color:var(--blue)}.kd.red{color:var(--danger)}.kd.p{color:var(--purple)}.kd.t{color:var(--teal)}
+.ks{font-size:10.5px;color:#7c85b0;margin-top:2px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:20px 22px;margin-bottom:12px}
+.card h3{font-size:14.5px;font-weight:700;color:var(--heading);margin-bottom:11px;display:flex;align-items:center;gap:9px}
+.ic{width:26px;height:26px;border-radius:6px;background:rgba(192,132,252,.12);display:flex;align-items:center;justify-content:center;font-size:13px;flex-shrink:0}
+.card p{color:#6872a8;margin-bottom:9px;font-size:14px}
+.card p:last-child{margin-bottom:0}
+.hl{color:var(--green);font-weight:600}.hlb{color:var(--blue);font-weight:600}.hlw{color:var(--warn);font-weight:600}.hlr{color:var(--danger);font-weight:600}.hlp{color:var(--purple);font-weight:600}.hlo{color:var(--orange);font-weight:600}.hlt{color:var(--teal);font-weight:600}
+.dt{width:100%;border-collapse:collapse;font-size:13px;margin:10px 0}
+.dt th{text-align:left;padding:8px 10px;background:var(--surface2);color:#8892c0;font-size:10.5px;text-transform:uppercase;letter-spacing:1px;font-weight:600}
+.dt td{padding:8px 10px;border-bottom:1px solid var(--border);color:#6872a8}
+.dt tr:last-child td{border-bottom:none}
+.dt td:first-child{color:var(--heading);font-weight:600}
+.dt td.g{color:var(--green);font-family:'JetBrains Mono',monospace;font-weight:700}
+.dt td.b{color:var(--blue);font-family:'JetBrains Mono',monospace;font-weight:700}
+.dt td.w{color:var(--warn);font-family:'JetBrains Mono',monospace;font-weight:700}
+.dt td.r{color:var(--danger);font-family:'JetBrains Mono',monospace;font-weight:700}
+.dt td.p{color:var(--purple);font-family:'JetBrains Mono',monospace;font-weight:700}
+.dt td.t{color:var(--teal);font-family:'JetBrains Mono',monospace;font-weight:700}
+.ul{list-style:none;padding:0}
+.ul li{padding:4px 0 4px 20px;position:relative;color:#6872a8;font-size:14px}
+.ul li::before{content:'→';position:absolute;left:0;color:var(--purple);font-weight:700}
+.ul li.risk::before{content:'⚠';color:var(--danger);font-size:11px;top:6px}
+.ul li.neu::before{content:'◆';color:var(--teal);font-size:9px;top:7px}
+.tl{position:relative;padding-left:20px}
+.tl::before{content:'';position:absolute;left:6px;top:6px;bottom:6px;width:2px;background:var(--border)}
+.tli{position:relative;padding-bottom:16px}
+.tli:last-child{padding-bottom:0}
+.tld{position:absolute;left:-18px;top:5px;width:10px;height:10px;border-radius:50%;border:2px solid var(--purple);background:var(--bg)}
+.tld.g{border-color:var(--green)}.tld.w{border-color:var(--warn)}.tld.b{border-color:var(--blue)}.tld.r{border-color:var(--danger)}
+.tldate{font-size:11px;font-family:'JetBrains Mono',monospace;color:var(--purple);font-weight:600;margin-bottom:2px}
+.tllbl{font-size:13.5px;color:var(--heading);font-weight:600}
+.tldesc{font-size:12.5px;color:#7c85b0;margin-top:2px}
+.frow{display:flex;align-items:center;gap:10px;padding:7px 0;border-bottom:1px solid var(--border)}
+.frow:last-child{border-bottom:none}
+.flvl{font-family:'JetBrains Mono',monospace;font-size:11px;color:#8892c0;width:90px}
+.fprice{font-family:'JetBrains Mono',monospace;font-size:15px;font-weight:600;color:var(--heading);width:72px}
+.fbar{flex:1;height:4px;background:var(--surface2);border-radius:2px;overflow:hidden}
+.fbar-fill{height:100%;border-radius:2px}
+.ftag{width:130px;text-align:right}
+.tag{display:inline-block;padding:2px 9px;border-radius:20px;font-size:11px;font-weight:700}
+.tg{background:rgba(52,211,153,.12);color:var(--green)}
+.tb{background:rgba(56,189,248,.12);color:var(--blue)}
+.tw{background:rgba(251,191,36,.12);color:var(--warn)}
+.tr{background:rgba(248,113,113,.12);color:var(--danger)}
+.tp{background:rgba(129,140,248,.12);color:var(--accent)}
+.tt{background:rgba(45,212,191,.12);color:var(--teal)}
+.to{background:rgba(251,146,60,.12);color:var(--orange)}
+.tpu{background:rgba(192,132,252,.12);color:var(--purple)}
+.pg{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:12px}
+@media(max-width:600px){.pg{grid-template-columns:1fr}}
+.pc{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:16px}
+.pc .hz{font-size:10.5px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:8px}
+.pc h4{font-size:13px;color:var(--heading);margin-bottom:6px}
+.pc ul{list-style:none;padding:0}
+.pc ul li{font-size:12.5px;color:#94a3b8;padding:3px 0 3px 12px;position:relative}
+.pc ul li::before{content:'·';position:absolute;left:0;font-weight:900;font-size:16px;top:-1px}
+.cpt{background:var(--surface2);border-radius:10px;padding:14px 16px;margin:12px 0}
+.cpt-row{display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid var(--border);font-size:13px}
+.cpt-row:last-child{border-bottom:none}
+.cpt-lbl{color:#8892c0}
+.cpt-val{font-family:'JetBrains Mono',monospace;font-weight:700}
+.verdict{background:linear-gradient(135deg,rgba(192,132,252,.05),rgba(52,211,153,.03));border:1px solid rgba(192,132,252,.2);border-radius:12px;padding:22px}
+.verdict .vt{font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--purple);margin-bottom:12px}
+.verdict p{color:#6872a8;margin-bottom:9px;font-size:14px}
+.verdict p:last-child{margin-bottom:0}
+.conclu{font-size:14.5px;font-weight:600;color:var(--heading);border-top:1px solid var(--border);padding-top:13px;margin-top:13px}
+.gap{height:26px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<div class="hero">
+  <div class="badge">✂️ Analyse Forum · ALCLS / CLLS · Euronext Growth + Nasdaq · 24/03/2026</div>
+  <h1>Cellectis — CAR-T allogéniques "off-the-shelf" · TALEN® · Phase 2 pivot lancée<br>Trésorerie 211 M$ · Résultats 2025 publiés le 19/03/2026</h1>
+  <div class="hero-meta">
+    <span>📅 24 mars 2026 — 09h36</span>
+    <span>💶 Cours ~2,985 € (-1%) · live</span>
+    <span>🏢 Paris · New York · Raleigh · CEO André Choulika (fondateur)</span>
+    <span>⚠️ NPC — pas un conseil en investissement</span>
+  </div>
+</div>
+
+<!-- ALERT RÉSULTATS -->
+<div class="alert ag">
+  <div class="at">📊 Résultats FY2025 publiés 19/03/2026 — Trésorerie 211 M$ · Runway S2 2027</div>
+  <p><strong>Cellectis publie ses résultats FY2025 le 19 mars 2026.</strong> Le point clé : <strong>trésorerie de 211 M$ au 31/12/2025</strong> (dont 144,8 M$ de dépôts à terme + 4,4 M$ de trésorerie bloquée), avec projection de financement <strong>jusqu'au second semestre 2027</strong>. L'essai pivot Phase 2 BALLI-01 (lasmé-cel, LAL-B) est en cours de recrutement. André Choulika : <em>"Entre les données intermédiaires Phase 2 pour lasmé-cel et les données complètes Phase 1 pour éti-cel, dans les deux cas attendus au Q4 2026, l'année s'annonce importante."</em></p>
+</div>
+
+<!-- ALERT LASMÉ-CEL 100% ORR -->
+<div class="alert ap">
+  <div class="at">🎯 Lasmé-cel — 100% ORR dans la population cible Phase 2 · BLA 2028 en vue</div>
+  <p><strong>Les données de Phase 1 présentées lors du R&D Day d'octobre 2025 sont remarquables :</strong> 100% d'ORR dans la population cible Phase 2 (n=9), 83% à la dose RP2D (n=12), 68% overall (n=22). Lasmé-cel a permis à <strong>tous les patients de la population cible de devenir éligibles à une greffe</strong> — dans un contexte de LAL-B en 3ème ligne ou au-delà, l'un des cancers les plus difficiles à traiter. Phase 2 pivot BALLI-01 lancée en octobre 2025. Analyse intermédiaire <strong>Q4 2026</strong>. BLA prévu <strong>2028</strong>.</p>
+</div>
+
+<!-- ALERT ASTRAZENECA SERVIER -->
+<div class="alert ab">
+  <div class="at">💰 AstraZeneca ($245M) · Servier/Allogene ($340M milestones) — Deux partenariats structurants</div>
+  <p><strong>AstraZeneca</strong> a investi 245 M$ total dans Cellectis (105 M$ initial + 140 M$ additionnel en 2024) pour co-développer jusqu'à 10 produits de thérapie cellulaire et génique. <strong>Servier (à travers Allogene)</strong> développe cema-cel (CD19) en Phase 2 pivot ALPHA3 : Cellectis peut prétendre à <strong>jusqu'à 340 M$ de milestones + redevances à deux chiffres</strong> sur les ventes. Analyse intermédiaire ALPHA3 confirmée <strong>avril 2026</strong> — catalyseur imminent.</p>
+</div>
+
+<!-- KPIs -->
+<div class="slbl">Chiffres clés — Résultats FY2025 (19/03/2026)</div>
+<div class="kg">
+  <div class="kpi"><div class="kl">Cours live</div><div class="kv">~2,985 €</div><div class="kd warn">-1% · 09h36</div><div class="ks">52s : 1,10 € – 4,84 €</div></div>
+  <div class="kpi"><div class="kl">Trésorerie fin 2025</div><div class="kv">211 M$</div><div class="kd up">▲ solide</div><div class="ks">Runway jusqu'au S2 2027</div></div>
+  <div class="kpi"><div class="kl">RSI hebdo</div><div class="kv">45,73</div><div class="kd bl">Neutre</div><div class="ks">MACD -0,448 légèrement neg.</div></div>
+  <div class="kpi"><div class="kl">Lasmé-cel ORR</div><div class="kv">100%</div><div class="kd up">pop. cible P2</div><div class="ks">83% RP2D · 68% overall</div></div>
+  <div class="kpi"><div class="kl">Analyse intérim P2</div><div class="kv">Q4 2026</div><div class="kd p">BALLI-01</div><div class="ks">LAL-B r/r · n=40 prévu</div></div>
+  <div class="kpi"><div class="kl">ALPHA3 (Servier)</div><div class="kv">Avril 2026</div><div class="kd warn">J+14 environ</div><div class="ks">Analyse intermédiaire futilité</div></div>
+  <div class="kpi"><div class="kl">Milestones Servier</div><div class="kv">$340 M</div><div class="kd up">+ royalties 2 chiffres</div><div class="ks">Via Allogene · cema-cel CD19</div></div>
+  <div class="kpi"><div class="kl">Partenariat AZ</div><div class="kv">$245 M</div><div class="kd up">investi à ce jour</div><div class="ks">10 produits co-développés</div></div>
+  <div class="kpi"><div class="kl">BLA lasmé-cel</div><div class="kv">2028</div><div class="kd p">trajectoire claire</div><div class="ks">1er CAR-T allogénique LAL-B</div></div>
+  <div class="kpi"><div class="kl">Consensus objectif</div><div class="kv">~6,50-7,25 €</div><div class="kd up">+118-143%</div><div class="ks">4-6 analystes · Achat</div></div>
+</div>
+
+<!-- PRÉSENTATION -->
+<div class="gap"></div>
+<div class="slbl">Présentation — Cellectis & la technologie TALEN®</div>
+<div class="card">
+  <h3><span class="ic">✂️</span> L'inventeur des CAR-T allogéniques "off-the-shelf" — TALEN® = ciseaux moléculaires propriétaires</h3>
+  <p>Cellectis (fondée en 1999, Paris) est la société qui a <strong>inventé le concept des cellules CAR-T allogéniques prêtes à l'emploi</strong> — des thérapies cellulaires fabriquées à partir de cellules de donneurs sains, stockées et disponibles immédiatement, contrairement aux CAR-T autologues qui nécessitent 4-6 semaines de fabrication par patient. Le CEO fondateur <strong>André Choulika</strong> dirige la société depuis sa création.</p>
+  <p>La technologie clé : <strong>TALEN®</strong> (Transcription Activator-Like Effector Nuclease) — une plateforme d'édition du génome propriétaire qui coupe l'ADN de manière précise, permettant de modifier les cellules immunitaires pour qu'elles ne soient pas rejetées par le patient receveur (knock-out des gènes TCR et CD52 notamment). Cellectis contrôle <strong>l'intégralité de la chaîne de valeur</strong> : édition génomique → production → essai clinique.</p>
+  <table class="dt">
+    <tr><th>Programme</th><th>Cible</th><th>Indication</th><th>Stade</th><th>Partenaire</th></tr>
+    <tr><td>Lasmé-cel (UCART22)</td><td class="p">CD22</td><td style="color:#6872a8">LAL-B r/r 3L+ adultes</td><td class="g">Phase 2 pivot BALLI-01 ✅</td><td class="t">Cellectis (propre)</td></tr>
+    <tr><td>Éti-cel (UCART 20x22)</td><td class="p">CD20 + CD22</td><td style="color:#6872a8">LNH r/r</td><td class="b">Phase 1 NATHALI-01</td><td class="t">Cellectis (propre)</td></tr>
+    <tr><td>Cema-cel (ALLO-501)</td><td class="p">CD19</td><td style="color:#6872a8">LBCL consolidation 1L</td><td class="b">Phase 2 pivot ALPHA3</td><td class="t">Servier/Allogene</td></tr>
+    <tr><td>Pipeline AstraZeneca</td><td class="p">Multi-cibles</td><td style="color:#6872a8">Oncologie · Immuno · Maladies génét.</td><td style="color:#6872a8">Pré-clinique / dev.</td><td class="t">AstraZeneca</td></tr>
+    <tr><td>cssDNA (non-viral)</td><td class="p">TALEN® + cssDNA</td><td style="color:#6872a8">Thérapie génique (drépanocytose...)</td><td class="b">Recherche (Nature Comm. 2025)</td><td class="t">Cellectis (propre)</td></tr>
+  </table>
+</div>
+
+<!-- LASMÉ-CEL DETAILS -->
+<div class="card">
+  <h3><span class="ic">🎯</span> Lasmé-cel — Le programme phare · Phase 2 pivot · BLA 2028</h3>
+  <p>Lasmé-cel (UCART22) cible CD22 dans la <strong>leucémie lymphoblastique aiguë à cellules B (LAL-B) en rechute ou réfractaire après 3 lignes</strong> — population sans option thérapeutique efficace (survie médiane < 6 mois sans traitement). C'est le programme le plus avancé de Cellectis et le potentiellement premier CAR-T allogénique approuvé dans cette indication.</p>
+  <div class="cpt">
+    <div class="cpt-row"><div class="cpt-lbl">ORR overall Phase 1 (n=22, Process 2)</div><div class="cpt-val" style="color:var(--green)">68%</div></div>
+    <div class="cpt-row"><div class="cpt-lbl">ORR à la dose RP2D (n=12)</div><div class="cpt-val" style="color:var(--green)">83%</div></div>
+    <div class="cpt-row"><div class="cpt-lbl">ORR population cible Phase 2 (n=9)</div><div class="cpt-val" style="color:var(--teal);font-size:16px;font-weight:800">100% 🏆</div></div>
+    <div class="cpt-row"><div class="cpt-lbl">Taux RC/RCi</div><div class="cpt-val" style="color:var(--green)">56% · dont ~80% MRD-négatif</div></div>
+    <div class="cpt-row"><div class="cpt-lbl">Survie médiane OS (MRD-négatif CR/CRi)</div><div class="cpt-val" style="color:var(--blue)">14,8 mois</div></div>
+    <div class="cpt-row"><div class="cpt-lbl">Tolérance (Phase 1, n=40)</div><div class="cpt-val" style="color:var(--green)">Bien toléré · 1 cas grade 2 IEC-HS résolu</div></div>
+    <div class="cpt-row"><div class="cpt-lbl">Phase 2 pivot BALLI-01</div><div class="cpt-val" style="color:var(--purple)">Lancée oct. 2025 · Analyse intérim Q4 2026</div></div>
+    <div class="cpt-row"><div class="cpt-lbl">Dépôt BLA FDA</div><div class="cpt-val" style="color:var(--warn)">2028 (si données P2 positives)</div></div>
+  </div>
+  <p style="margin-top:8px">La performance de <strong>100% d'ORR dans la population cible Phase 2</strong> est un signal clinique exceptionnel dans cette indication. Tous les patients de la population cible sont devenus éligibles à une greffe — ce qui est le critère de succès le plus important dans ce contexte. La combinaison avec l'IL-2 à faible dose est en cours pour améliorer la durabilité.</p>
+</div>
+
+<!-- SERVIER / AZ -->
+<div class="card">
+  <h3><span class="ic">💰</span> Deux partenariats structurants — Visibilité financière + pipeline externe</h3>
+  <table class="dt">
+    <tr><th>Partenaire</th><th>Programme</th><th>Engagement financier</th><th>Catalyseur imminent</th></tr>
+    <tr><td>Servier (via Allogene)</td><td style="color:#6872a8">Cema-cel CD19 · LBCL Phase 2 ALPHA3</td><td class="g">$340 M milestones + royalties 2 chiffres</td><td class="warn">Analyse intermédiaire ALPHA3 avril 2026 ⚡</td></tr>
+    <tr><td>AstraZeneca</td><td style="color:#6872a8">10 produits co-développés · oncologie + immuno + maladies génét.</td><td class="g">$245 M investis à ce jour</td><td class="b">Activités conformes au plan</td></tr>
+  </table>
+  <div style="background:rgba(251,191,36,.07);border:1px solid rgba(251,191,36,.25);border-radius:8px;padding:12px 16px;margin-top:12px">
+    <div style="font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--warn);margin-bottom:7px">⚡ CATALYSEUR IMMINENT — Analyse intermédiaire ALPHA3 · Avril 2026</div>
+    <p style="color:#fde68a;margin:0;font-size:13.5px">L'analyse intermédiaire de futilité de l'essai pivot ALPHA3 (cema-cel, Allogene/Servier) est <strong style="color:#fefce8">confirmée pour avril 2026</strong> — soit dans 2-3 semaines. Cette analyse porte sur la clairance de la MRD et les premiers résultats de sécurité. Si positive, elle déclencherait potentiellement des milestones en faveur de Cellectis et renforcerait la crédibilité de toute la plateforme CAR-T allogénique.</p>
+  </div>
+</div>
+
+<!-- CHRONOLOGIE -->
+<div class="gap"></div>
+<div class="slbl">Chronologie — 12 mois de jalons cliniques</div>
+<div class="card">
+  <h3><span class="ic">⚡</span> Un agenda 2026 chargé en catalyseurs binaires</h3>
+  <div class="tl">
+    <div class="tli">
+      <div class="tld g"></div>
+      <div class="tldate">OCT. 2025 ✅</div>
+      <div class="tllbl">R&D Day — Données Phase 1 complètes lasmé-cel · Design Phase 2 révélé <span class="tag tg">DONNÉES MAJEURES</span></div>
+      <div class="tldesc">Présentation des données Phase 1 complètes de BALLI-01 : 100% ORR population cible, 83% RP2D. Révélation du design Phase 2 pivot et de la trajectoire réglementaire BLA 2028. André Choulika : "Trajectoire réglementaire claire pour devenir potentiellement la première thérapie CAR-T prête à l'emploi."</div>
+    </div>
+    <div class="tli">
+      <div class="tld g"></div>
+      <div class="tldate">OCT. 2025 ✅</div>
+      <div class="tllbl">Lancement Phase 2 pivot BALLI-01 (lasmé-cel, LAL-B) <span class="tag tg">PIVOT LANCÉ</span></div>
+      <div class="tldesc">Début du recrutement de l'essai pivot Phase 2 BALLI-01 évaluant lasmé-cel dans la LAL-B en rechute ou réfractaire. L'analyse intermédiaire est prévue pour Q4 2026 (n=40).</div>
+    </div>
+    <div class="tli">
+      <div class="tld b"></div>
+      <div class="tldate">NOV. 2025 ✅</div>
+      <div class="tllbl">Publication Nature Communications — cssDNA thérapie génique non-virale <span class="tag tb">SCIENCE</span></div>
+      <div class="tldesc">Cellectis publie dans Nature Communications une avancée sur le cssDNA (ADN simple brin circulaire) comme matrice non-virale pour l'insertion de gènes dans les cellules souches hématopoïétiques. Ouvre la voie à la prochaine génération de thérapies non-virales.</div>
+    </div>
+    <div class="tli">
+      <div class="tld g"></div>
+      <div class="tldate">19 MARS 2026 ✅</div>
+      <div class="tllbl">Résultats FY2025 — Trésorerie 211 M$ · Runway S2 2027 <span class="tag tg">FINANCIER</span></div>
+      <div class="tldesc">Publication des résultats annuels 2025. Points clés : trésorerie 211 M$ (solide), runway S2 2027, Phase 2 BALLI-01 en recrutement, données Q4 2026. Conférence téléphonique le 20/03/2026.</div>
+    </div>
+    <div class="tli">
+      <div class="tld w"></div>
+      <div class="tldate">AVRIL 2026 — J+14 ⚡</div>
+      <div class="tllbl">Analyse intermédiaire ALPHA3 (cema-cel Servier/Allogene) · Clairance MRD <span class="tag tw">CATALYSEUR IMMINENT</span></div>
+      <div class="tldesc">Analyse de futilité intermédiaire de l'essai Phase 2 randomisé ALPHA3 (consolidation 1L LBCL). Porte sur la clairance de la MRD et les premiers résultats de sécurité. Déclencheur potentiel de milestones pour Cellectis. Résultat positif = signal fort pour la plateforme allogénique.</div>
+    </div>
+    <div class="tli">
+      <div class="tld w"></div>
+      <div class="tldate">Q4 2026</div>
+      <div class="tllbl">Analyse intermédiaire Phase 2 BALLI-01 (lasmé-cel, n=40) <span class="tag tw">CATALYSEUR MAJEUR</span></div>
+      <div class="tldesc">L'événement clinique le plus important de 2026 pour Cellectis. N=40 patients. Si les données confirment l'efficacité observée en Phase 1 (100% ORR population cible), c'est le signal vers un BLA accéléré en 2027-2028.</div>
+    </div>
+    <div class="tli">
+      <div class="tld w"></div>
+      <div class="tldate">Q4 2026</div>
+      <div class="tllbl">Données complètes Phase 1 éti-cel (LNH) — avec cohorte IL-2 <span class="tag tw">DONNÉES PHASE 1</span></div>
+      <div class="tldesc">Éti-cel (UCART 20x22, double cibles CD20+CD22) : données complètes Phase 1 incluant la cohorte avec IL-2 à faible dose. Déjà 88% ORR et 63% RC aux niveaux de dose actuels, avec 93% des patients ayant déjà reçu un CAR-T anti-CD19.</div>
+    </div>
+    <div class="tli">
+      <div class="tld b"></div>
+      <div class="tldate">2028</div>
+      <div class="tllbl">BLA FDA lasmé-cel (si données P2 positives) <span class="tag tb">OBJECTIF RÉGLEMENTAIRE</span></div>
+      <div class="tldesc">Si l'analyse intermédiaire Q4 2026 et les données complètes de BALLI-01 confirment l'efficacité, Cellectis vise un dépôt BLA en 2028 pour lasmé-cel comme premier CAR-T allogénique approuvé dans la LAL-B réfractaire.</div>
+    </div>
+  </div>
+</div>
+
+<!-- TECHNIQUE -->
+<div class="gap"></div>
+<div class="slbl">Analyse technique — Graphique 1 Semaine au 24/03/2026</div>
+<div class="card">
+  <h3><span class="ic">📈</span> Cours ~2,985 € · RSI 45,73 · MACD -0,448 · Consolidation sur support horizontal</h3>
+  <p>Le graphique hebdomadaire montre un historique en plusieurs phases : longue compression entre 1 et 2 € (2023-2024), spike vers ~5,48 € (fin 2025 sur l'actualité lasmé-cel + R&D Day), puis retour dans la zone 2,5-3,50 €. Le cours évolue actuellement <strong>sur le support horizontal majeur à ~3,00 €</strong> (ligne verte visible sur le graphique). RSI neutre à 45,73 — ni survendu ni suracheté.</p>
+
+  <div style="background:rgba(192,132,252,.07);border:1px solid rgba(192,132,252,.2);border-radius:8px;padding:10px 14px;margin-bottom:12px;font-size:12px;color:#e9d5ff">
+    📐 <strong style="color:#f3e8ff">Niveaux techniques lus sur le graphique ProRealTime (support/résistances horizontaux)</strong> · Pas de tracé Fibonacci fourni — à faire sur graphique réel
+  </div>
+  <div style="margin:14px 0">
+    <div class="frow"><div class="flvl">Support abs.</div><div class="fprice" style="color:#4a5a7a">~1,10 €</div><div class="fbar"><div class="fbar-fill" style="width:5%;background:#4a5a7a"></div></div><span class="ftag"><span class="tag" style="background:rgba(74,90,122,.2);color:#8a9abc">plancher hist.</span></span></div>
+    <div class="frow"><div class="flvl">Support S2</div><div class="fprice" style="color:var(--green)">~2,256 €</div><div class="fbar"><div class="fbar-fill" style="width:28%;background:var(--green)"></div></div><span class="ftag"><span class="tag tg">S2 visible</span></span></div>
+    <div class="frow" style="background:rgba(192,132,252,.04);border-radius:6px;padding:7px 4px"><div class="flvl" style="color:var(--purple)">COURS</div><div class="fprice" style="color:var(--purple)">~2,985 €</div><div class="fbar"><div class="fbar-fill" style="width:38%;background:var(--purple)"></div></div><span class="ftag"><span class="tag tpu">support S1 ~3 €</span></span></div>
+    <div class="frow"><div class="flvl">Résist. R1</div><div class="fprice" style="color:var(--warn)">~3,345 €</div><div class="fbar"><div class="fbar-fill" style="width:46%;background:var(--warn)"></div></div><span class="ftag"><span class="tag tw">R1 proche</span></span></div>
+    <div class="frow"><div class="flvl">Résist. R2</div><div class="fprice" style="color:var(--orange)">~3,605 €</div><div class="fbar"><div class="fbar-fill" style="width:53%;background:var(--orange)"></div></div><span class="ftag"><span class="tag to">R2</span></span></div>
+    <div class="frow"><div class="flvl">Résist. rouge</div><div class="fprice" style="color:var(--danger)">~4,503 €</div><div class="fbar"><div class="fbar-fill" style="width:72%;background:var(--danger)"></div></div><span class="ftag"><span class="tag tr">R3 majeure</span></span></div>
+    <div class="frow"><div class="flvl">Pic 52s</div><div class="fprice" style="color:var(--accent)">~4,84 €</div><div class="fbar"><div class="fbar-fill" style="width:83%;background:var(--accent)"></div></div><span class="ftag"><span class="tag tp">pic récent</span></span></div>
+  </div>
+
+  <div style="background:rgba(129,140,248,.07);border:1px solid rgba(129,140,248,.25);border-radius:8px;padding:13px 16px;margin:12px 0">
+    <div style="font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--accent);margin-bottom:8px">⚖️ RSI 45 neutre · MACD légèrement négatif · Support horizontal ~3 € à tenir</div>
+    <p style="color:#c4b5fd;margin-bottom:6px;font-size:13.5px">Le cours est en train de tester le <strong style="color:#ede9fe">support horizontal majeur à ~3,00 €</strong> (ligne verte). RSI à 45,73 — pas de signal de survente, ce qui ne confirme pas un rebond immédiat mais n'appelle pas non plus à une accélération baissière. Le MACD légèrement négatif (-0,448) reflète la consolidation post-spike en cours.</p>
+    <p style="color:#c4b5fd;margin-bottom:0;font-size:13.5px"><strong style="color:#ede9fe">Scénario haussier :</strong> tenu du support 3,00 € + catalyseur ALPHA3 avril → retour vers 3,345-3,605 €. <strong style="color:#ede9fe">Scénario baissier :</strong> rupture 3,00 € → prochain support à 2,256 €. La résistance rouge majeure à ~4,503 € constitue l'objectif d'un scénario de re-rating post-BALLI.</p>
+  </div>
+  <p>⚠️ <strong>Note :</strong> je n'ai pas pu faire un tracé Fibonacci précis sans les valeurs exactes des mèches sur ce graphique. Pour affiner les niveaux, tracer le Fibonacci depuis le plancher absolu (~1,10 €) vers le pic 52 semaines (~4,84 €) sur ProRealTime.</p>
+</div>
+
+<!-- CONSENSUS -->
+<div class="gap"></div>
+<div class="slbl">Consensus analystes — 24/03/2026</div>
+<div class="card">
+  <h3><span class="ic">📊</span> 4-6 analystes · Achat majoritaire · Objectif moyen ~6,50-7,25 € · +118-143%</h3>
+  <table class="dt">
+    <tr><th>Maison (Nasdaq CLLS)</th><th>Recommandation</th><th>Objectif $</th><th>Potentiel</th><th>Note</th></tr>
+    <tr><td>Citizens</td><td class="g">Achat</td><td class="g">~$10</td><td class="g">fort</td><td style="color:#6872a8">Coverage active</td></tr>
+    <tr><td>Jefferies</td><td class="g">Achat</td><td class="g">~$10</td><td class="g">fort</td><td style="color:#6872a8">Coverage active</td></tr>
+    <tr><td>Oppenheimer</td><td class="g">Achat</td><td class="b">~$7-8</td><td class="g">significatif</td><td style="color:#6872a8">Coverage active</td></tr>
+    <tr><td>Oddo BHF</td><td class="g">Achat</td><td class="b">~€6-7</td><td class="g">significatif</td><td style="color:#6872a8">Paris</td></tr>
+    <tr><td>Wells Fargo</td><td style="color:#6872a8">Neutre</td><td class="w">~$4</td><td class="w">limité</td><td style="color:#6872a8">Conserver</td></tr>
+    <tr style="background:rgba(52,211,153,.05)"><td><strong>Consensus moyen</strong></td><td class="g">Achat (3A + 2N)</td><td class="g" style="font-size:14px">~$7,25 / ~6,50 €</td><td class="g" style="font-size:14px">+118-143%</td><td style="color:#6872a8">Investing.com</td></tr>
+  </table>
+  <div style="background:rgba(192,132,252,.07);border:1px solid rgba(192,132,252,.25);border-radius:8px;padding:12px 16px;margin-top:12px">
+    <p style="color:#e9d5ff;margin:0;font-size:13.5px"><strong style="color:#f3e8ff">Point clé sur la valorisation :</strong> à ~3,00 €, la capitalisation de Cellectis est d'environ <strong style="color:#f3e8ff">220-230 M€</strong> (hors dette). La société détient <strong style="color:#f3e8ff">211 M$ de trésorerie</strong> (~195 M€), soit ~85% de la capitalisation boursière actuelle en cash. Autrement dit, le marché valorise <strong style="color:#f3e8ff">toute la plateforme TALEN®, les essais cliniques, les partenariats AZ et Servier pour ~35-40 M€</strong>. C'est une valorisation d'option très comprimée.</p>
+  </div>
+</div>
+
+<!-- CT MT LT -->
+<div class="gap"></div>
+<div class="slbl">Perspectives CT / MT / LT</div>
+<div class="pg">
+  <div class="pc">
+    <div class="hz" style="color:var(--warn)">🕐 CT · 0-3 mois</div>
+    <h4>Catalyseurs immédiats</h4>
+    <ul>
+      <li>Analyse ALPHA3 (Servier) — avril 2026</li>
+      <li>Support 3,00 € à tenir</li>
+      <li>Conférence call FY2025 (20/03)</li>
+      <li>Avancement recrutement BALLI-01</li>
+    </ul>
+    <h4 style="margin-top:10px;color:var(--warn)">Risques CT</h4>
+    <ul>
+      <li>ALPHA3 futilité négative</li>
+      <li>Rupture support 3,00 €</li>
+      <li>Sentiment risk-off biotech</li>
+    </ul>
+  </div>
+  <div class="pc">
+    <div class="hz" style="color:var(--green)">📅 MT · 3-12 mois</div>
+    <h4>Moteurs de re-rating</h4>
+    <ul>
+      <li>Données intérim BALLI-01 (Q4 2026)</li>
+      <li>Données Phase 1 complètes éti-cel</li>
+      <li>Milestones Servier si ALPHA3 ok</li>
+      <li>Nouvelles annonces AZ</li>
+      <li>Recrutement accéléré BALLI-01</li>
+    </ul>
+    <h4 style="margin-top:10px;color:var(--warn)">Risques MT</h4>
+    <ul>
+      <li>Données BALLI-01 décevantes</li>
+      <li>Concurrence Allogene, Precision Bio</li>
+      <li>Burn rate > 211 M$ si délais</li>
+    </ul>
+  </div>
+  <div class="pc">
+    <div class="hz" style="color:var(--purple)">🔭 LT · 12 mois+</div>
+    <h4>Thèse haussière</h4>
+    <ul>
+      <li>BLA lasmé-cel 2028 → 1er CAR-T allogen. approuvé LAL-B</li>
+      <li>10 produits AZ → pipeline externe massif</li>
+      <li>Royalties Servier à deux chiffres</li>
+      <li>cssDNA = prochaine génération thérapie génique</li>
+      <li>Cible d'acquisition (AZ, Pfizer, J&J)</li>
+    </ul>
+    <h4 style="margin-top:10px;color:var(--danger)">Risques LT</h4>
+    <ul>
+      <li>Échec Phase 2 BALLI-01</li>
+      <li>Toxicité GvHD / IEC-HS grade élevé</li>
+      <li>CAR-T autologues restent dominants</li>
+    </ul>
+  </div>
+</div>
+
+<!-- VERDICT -->
+<div class="gap"></div>
+<div class="slbl">Mon avis personnel</div>
+<div class="verdict">
+  <div class="vt">💬 Verdict — L'inventeur du concept, avec les données cliniques pour le prouver</div>
+  <p>Cellectis est une situation rare : <strong>la société qui a inventé le concept des CAR-T allogéniques</strong>, avec une plateforme technologique propriétaire (TALEN®), deux partenaires stratégiques de premier plan (AZ, Servier), une trésorerie de 211 M$ (runway S2 2027) et un programme Phase 2 pivot lancé sur des données Phase 1 de 100% d'ORR dans la population cible.</p>
+  <p>Ce qui me convainc :</p>
+  <ul class="ul" style="margin:8px 0">
+    <li><span class="hlp">100% ORR dans la population Phase 2 cible</span> en Phase 1 — c'est exceptionnel dans un contexte de LAL-B r/r 3L+. Les CAR-T autologues (Kymriah) montrent ~40-50% d'ORR dans cette ligne. Cellectis fait 2× mieux sur une thérapie "off-the-shelf".</li>
+    <li class="neu"><span class="hlb">211 M$ de trésorerie</span> = la société n'a pas besoin de lever des fonds dans l'urgence. Elle peut financer BALLI-01 jusqu'à son analyse intermédiaire Q4 2026 sans dilution.</li>
+    <li><span class="hlt">ALPHA3 (Servier) en avril</span> = catalyseur gratuit dans 2 semaines. Si la futilité est rejetée (= pas de signal d'inutilité), c'est un signal positif pour toute la plateforme et potentiellement des milestones.</li>
+    <li class="risk"><span class="hlr">Le MACD légèrement négatif et le RSI à 45</span> indiquent une absence de momentum CT. Sans catalyseur immédiat, le titre peut rester en compression 3-3,50 €. ALPHA3 est le premier déclencheur potentiel.</li>
+    <li class="risk"><span class="hlr">La valorisation cash-adjusted est très basse</span> (~35-40 M€ pour tout le pipeline) — ce qui est soit une anomalie de marché, soit une prime de risque clinique élevée que le marché maintient jusqu'aux données BALLI-01.</li>
+  </ul>
+  <div class="conclu">
+    🎯 <strong>Dossier de conviction LT sur la thèse CAR-T allogénique — avec catalyseurs 2026 bien définis.</strong> <span style="color:var(--warn);font-weight:600">Support clé : 3,00 € (ligne verte) → 2,256 €. Résistances : 3,345 € → 3,605 € → 4,503 € (rouge). Catalyseur immédiat : ALPHA3 (Servier) avril 2026. Catalyseur majeur : analyse intérim BALLI-01 Q4 2026. Consensus Achat ~6,50-7,25 € (+118-143%). Tréso 211 M$ = ~85% de la capi = coussin de sécurité exceptionnel.</span>
+  </div>
+</div>
+
+<div style="margin-top:20px;padding:12px;background:var(--surface);border-radius:8px;font-size:11.5px;color:#7c85b0;text-align:center;border:1px solid var(--border)">
+  Sources : Résultats FY2025 Cellectis (19/03/2026), Communiqué stratégie 2026 (08/01/2026), R&D Day oct. 2025 (GlobeNewswire), Investing.com, Boursorama · Analyse personnelle non professionnelle · Ne constitue pas un conseil en investissement · DYOR
+</div>
+
+</div>
+</body>
+</html>
